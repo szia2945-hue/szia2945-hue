@@ -17,7 +17,6 @@ Python Developer in progress | Diving into Machine Learning & Agentic AI | Build
 
 ## 📌 Featured Projects
 - 🚨 [AI Disaster Response System](https://github.com/szia2945-hue/Disaster-backend) — AI-powered backend for real-time disaster detection and response.
-- 🛒 [Yalmart](https://github.com/szia2945-hue/Yalmart) — One-stop e-commerce platform for quality products.
 
 ## 📫 Connect with me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saqib-zia-581442363)
